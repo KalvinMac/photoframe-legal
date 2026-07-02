@@ -110,6 +110,27 @@ a:hover { text-decoration: underline; }
     max-width: 640px; margin: 0 auto 34px;
 }
 
+.hero-shot { margin-top: 54px; display: flex; justify-content: center; }
+.hero-shot .phone { width: 260px; }
+
+/* ---------- Phone mockup ---------- */
+.phone {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 8px;
+    border-radius: 40px;
+    background: linear-gradient(160deg, #2b2340, #120a1e);
+    box-shadow: 0 22px 60px rgba(30, 20, 80, 0.28), 0 2px 6px rgba(0,0,0,0.3);
+}
+.phone img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 32px;
+}
+
 .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .btn {
     display: inline-flex; align-items: center; gap: 8px;
@@ -137,6 +158,50 @@ section { padding: 64px 0; }
 .card .ico { font-size: 28px; margin-bottom: 12px; }
 .card h3 { margin: 0 0 8px; font-size: 18px; }
 .card p { margin: 0; color: var(--text-soft); font-size: 15px; }
+
+/* ---------- Showcase (alternating) ---------- */
+.showcase { padding-top: 24px; padding-bottom: 24px; }
+.show-row {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 56px;
+    align-items: center;
+    padding: 44px 0;
+}
+.show-row + .show-row { border-top: 1px solid var(--border); }
+.show-row.reverse .show-copy { order: 2; }
+.show-row.reverse .show-shot { order: 1; }
+.show-copy .eyebrow {
+    display: inline-block;
+    font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--brand);
+    margin-bottom: 12px;
+}
+.show-copy h2 { font-size: clamp(24px, 3.4vw, 32px); margin: 0 0 12px; letter-spacing: -0.02em; }
+.show-copy p { color: var(--text-soft); font-size: 17px; margin: 0 0 18px; max-width: 46ch; }
+.ticks { list-style: none; padding: 0; margin: 0; }
+.ticks li { position: relative; padding-left: 28px; margin: 9px 0; color: var(--text); }
+.ticks li::before {
+    content: "✓";
+    position: absolute; left: 0; top: 0;
+    color: var(--brand); font-weight: 700;
+}
+
+/* ---------- Gallery ---------- */
+.gallery { background: var(--bg-soft); }
+.shots {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 10px 4px 24px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+.shots .phone {
+    flex: 0 0 auto;
+    width: 230px;
+    scroll-snap-align: center;
+}
 
 .privacy-banner {
     background: linear-gradient(135deg, color-mix(in srgb, var(--brand) 12%, var(--bg-soft)), var(--bg-soft));
@@ -180,3 +245,18 @@ section { padding: 64px 0; }
 .footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 .footer a { color: var(--text-soft); }
 .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+    .show-row {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+    }
+    .show-row.reverse .show-copy { order: 2; }
+    .show-row.reverse .show-shot { order: 1; }
+    .show-copy p { margin-left: auto; margin-right: auto; }
+    .show-copy .ticks { display: inline-block; text-align: left; }
+    .show-shot .phone { max-width: 260px; }
+    .nav-links { gap: 16px; font-size: 14px; }
+}

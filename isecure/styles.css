@@ -126,6 +126,25 @@ img { max-width: 100%; display: block; }
 .btn-primary:hover { background: #2db14e; }
 .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); }
 .btn-ghost:hover { background: #2a2a2d; }
+
+/* Official-style "Download on the App Store" badge */
+.appstore-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 18px 9px 15px;
+  border-radius: 12px;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #fff;
+  line-height: 1;
+  transition: transform .08s ease, background .2s ease;
+}
+.appstore-badge:hover { text-decoration: none; transform: translateY(-1px); background: #111; }
+.appstore-badge svg { width: 24px; height: 24px; flex: none; fill: #fff; }
+.appstore-badge .as-text { display: flex; flex-direction: column; text-align: left; }
+.appstore-badge .as-small { font-size: 0.66rem; letter-spacing: 0.02em; opacity: 0.9; }
+.appstore-badge .as-big { font-size: 1.18rem; font-weight: 600; letter-spacing: -0.01em; }
 .badges {
   margin-top: 26px;
   display: flex;
