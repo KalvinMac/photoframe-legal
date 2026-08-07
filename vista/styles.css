@@ -193,6 +193,7 @@ img { max-width: 100%; display: block; }
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -221,6 +222,33 @@ img { max-width: 100%; display: block; }
 }
 .story-copy h3 { font-size: 1.45rem; letter-spacing: -0.01em; margin: 0 0 10px; }
 .story-copy p { color: var(--muted); font-size: 1.05rem; margin: 0; max-width: 40ch; }
+
+/* ---------- Apple TV screenshots ---------- */
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 8px;
+}
+.tv-frame {
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  background: #000;
+}
+.tv-frame img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.tv-caption {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 10px 0 0;
+}
 
 /* ---------- Privacy band ---------- */
 .privacy-band { text-align: center; }
@@ -320,7 +348,7 @@ img { max-width: 100%; display: block; }
   .cta-row { justify-content: center; }
   .hero-shot { order: -1; }
   .frame { max-width: 360px; }
-  .grid { grid-template-columns: 1fr 1fr; }
+  .grid, .grid-4 { grid-template-columns: 1fr 1fr; }
   .story-row, .story-row.reverse { grid-template-columns: 1fr; gap: 22px; }
   .story-row.reverse .story-shot { order: 0; }
   .story-copy { text-align: center; }
@@ -329,6 +357,7 @@ img { max-width: 100%; display: block; }
 }
 @media (max-width: 520px) {
   .nav-links { gap: 14px; }
-  .grid { grid-template-columns: 1fr; }
+  .grid, .grid-4 { grid-template-columns: 1fr; }
+  .tv-grid { grid-template-columns: 1fr; }
   .privacy-grid { grid-template-columns: 1fr; }
 }
