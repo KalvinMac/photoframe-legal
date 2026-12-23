@@ -3,284 +3,206 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vista Frame — Smart Photo Frame, HomeKit &amp; Apple Music for iPad &amp; Apple TV</title>
-  <meta name="description" content="Vista Frame turns your iPad or Apple TV into a beautiful digital photo frame — live weather, Apple Music, HomeKit controls, and your memories on display. Private by design.">
-
+  <title>Vista Frame: a photo frame you can touch</title>
+  <meta name="description" content="Vista Frame turns an iPad or Apple TV into a photo frame that also knows your day, your music and your front door. Free, with no account, ads or tracking.">
+  <meta name="theme-color" content="#ffc79f">
   <meta property="og:title" content="Vista Frame">
-  <meta property="og:description" content="Turn your iPad or Apple TV into a beautiful photo frame with live weather and HomeKit controls.">
+  <meta property="og:description" content="A photo frame you can touch, for iPad and Apple TV.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/hero-slideshow.png">
-
+  <meta property="og:image" content="https://iphotoframe.web.app/vista/images/frame.jpg">
   <link rel="icon" type="image/png" href="images/app-icon.png">
   <link rel="apple-touch-icon" href="images/app-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <!-- Nav -->
-  <header class="nav">
-    <div class="nav-inner">
-      <a class="brand" href="index.html">
-        <img class="brand-mark" src="images/app-icon.png" alt="">
-        <span>Vista Frame</span>
-      </a>
-      <nav class="nav-links">
-        <a href="../index.html">Apps</a>
-        <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="#appletv">Apple TV</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="images/app-icon.png" alt="" width="38" height="38">Vista Frame</a>
+      <nav aria-label="Main">
+        <a href="#new">What’s new</a>
+        <a href="#tv">Apple TV</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy</a>
-        <a class="nav-download" href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823" target="_blank" rel="noopener">Download</a>
       </nav>
+      <a class="get" href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823">Get the app</a>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-glow"></div>
-    <div class="hero-inner">
-      <div class="hero-text">
-        <img class="app-icon" src="images/app-icon.png" alt="Vista Frame app icon">
-        <p class="eyebrow">For iPad &amp; Apple TV</p>
-        <h1>Your memories,<br>beautifully&nbsp;framed.</h1>
-        <p class="hero-lede">Vista Frame turns your iPad or Apple TV into an always-on photo frame — with live weather, Apple Music, HomeKit cameras, room-by-room smart-home controls, and guest Wi-Fi in seconds. No accounts. No tracking. Completely private.</p>
-        <div class="hero-actions">
-          <a class="btn-store" href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823" target="_blank" rel="noopener">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.19-1.73-1.36-.14-2.65.8-3.34.8-.68 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.18-1.54 2.67-.39 6.62 1.1 8.79.73 1.06 1.6 2.25 2.74 2.21 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.08 2.65-2.15.84-1.23 1.18-2.42 1.2-2.48-.03-.01-2.29-.88-2.31-3.49zM14.87 5.98c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.3-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.21z"/></svg>
-            <span class="store-text">
-              <span class="store-small">Download on the</span>
-              <span class="store-big">App Store</span>
-            </span>
-          </a>
-          <a class="btn-ghost" href="#features">Explore features</a>
-        </div>
-        <ul class="hero-badges">
-          <li>Private by design</li>
-          <li>HomeKit ready</li>
-          <li>iPad &amp; Apple TV</li>
-          <li>Apple Music built in</li>
-          <li>No ads or sign-in</li>
-        </ul>
-      </div>
-      <div class="hero-visual">
-        <div class="device-frame">
-          <img src="images/hero-slideshow.png" alt="Vista Frame showing a full-screen photo slideshow with clock overlay">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Features -->
-  <section id="features" class="section">
-    <div class="section-inner">
-      <p class="eyebrow center">Features</p>
-      <h2 class="section-title">Everything a photo frame should be.</h2>
-      <p class="section-sub">Built around the things you actually want on a screen sitting in your home.</p>
-
-      <div class="features-grid">
-        <div class="feat-card">
-          <div class="feat-icon">🖼️</div>
-          <h3>Beautiful Slideshows</h3>
-          <p>Full-screen photos and videos from any album or your whole library, with shuffle, adjustable timing, and a graceful Ken Burns motion effect.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">🕒</div>
-          <h3>Clock, Date &amp; Place</h3>
-          <p>An elegant overlay shows the time, the date a photo was taken, and the place it was captured — so every memory has context.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">📹</div>
-          <h3>Live HomeKit Cameras</h3>
-          <p>View one or all of your HomeKit security cameras live, right from the frame. Tap "Back to Frame" to return to your photos.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">💡</div>
-          <h3>Smart-Home Controls</h3>
-          <p>Control lights, locks, switches, garage doors, and fans by room. Your whole home, organized on one calm dashboard.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">🌤️</div>
-          <h3>Live Weather Screen</h3>
-          <p>A live weather chip on every photo. Tap it for a full-screen animated weather view — current conditions, 7-day forecast, and more, powered by Apple Weather.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">🎯</div>
-          <h3>Motion Tracking</h3>
-          <p>A doorbell or motion sensor can switch the frame to the right camera, then return to your photos automatically after a delay you set.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">📺</div>
-          <h3>Apple TV</h3>
-          <p>The full Vista Frame experience on Apple TV. Your photo slideshow, weather screen, and HomeKit controls — all navigable with the Siri Remote.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">🎵</div>
-          <h3>Apple Music Built In</h3>
-          <p>Search and play any song, album, or playlist from Apple Music right from the frame. Shuffle, repeat, skip, and browse your playlists — no phone needed.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">📶</div>
-          <h3>Guest Wi-Fi QR Code</h3>
-          <p>Show a scannable QR code on screen so guests can join your Wi-Fi in seconds. No more spelling out passwords — just tap, scan, and connect.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon">🔒</div>
-          <h3>Private by Design</h3>
-          <p>No accounts, no servers, no analytics. Your photos and HomeKit data never leave your device. Privacy isn't a setting — it's the default.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- iPad Screenshots -->
-  <section id="screenshots" class="section section-alt">
-    <div class="section-inner">
-      <p class="eyebrow center">See It in Action</p>
-      <h2 class="section-title">A glance at the frame, the dashboard, and the controls.</h2>
-
-      <div class="stories">
-        <div class="story">
-          <div class="story-img">
-            <img src="images/slideshow-controls.jpeg" alt="Slideshow playback controls with play, pause, clock and location" loading="lazy">
-          </div>
-          <div class="story-copy">
-            <h3>A frame that fades into the background</h3>
-            <p>Tap once for playback controls and a quick-access bar. The rest of the time, it's just your photos — clock and caption included.</p>
+  <main>
+    <section class="try">
+      <div class="wrap">
+        <div class="intro">
+          <h1>A photo frame you can touch</h1>
+          <div>
+            <p>Vista Frame turns an iPad or Apple TV into a photo frame that also knows your day, your music and your front door.</p>
+            <p>Try it here. Tap a ring on the frame, or a button below it.</p>
           </div>
         </div>
 
-        <div class="story story-flip">
-          <div class="story-img">
-            <img src="images/cameras.jpeg" alt="Grid of six live HomeKit security cameras" loading="lazy">
+        <div class="stage" id="stage">
+          <div class="ipad"><div class="screen">
+            <img id="shot" src="images/frame.jpg" alt="The frame: a photo with the time, the next event and the weather along the bottom" width="1600" height="1112">
+            <button class="spot" type="button" data-show="calendar" aria-label="Open the calendar" style="left:3.4%;top:86.3%;width:26.6%;height:5%"></button>
+            <button class="spot" type="button" data-show="weather" aria-label="Open the weather" style="left:30.4%;top:86.3%;width:4.8%;height:5%"></button>
+            <button class="spot" type="button" data-show="music" aria-label="Open music" style="left:3.4%;top:4.9%;width:4.75%;height:6.8%"></button>
+            <button class="spot" type="button" data-show="wifi" aria-label="Open guest Wi-Fi" style="left:91.85%;top:4.9%;width:4.75%;height:6.8%"></button>
+          </div></div>
+          <div class="about stack" aria-live="polite">
+            <h2 id="head" style="font-size:clamp(28px,2.7vw,38px)">The photo is the screen</h2>
+            <p id="text">Your photos fill it, with the time, your next event, and where and when the photo was taken.</p>
+            <button class="button" id="back" type="button" data-show="frame" hidden>Back to the photo</button>
           </div>
-          <div class="story-copy">
-            <h3>Every camera, one tap away</h3>
-            <p>Bring up a live grid of your HomeKit cameras — front door, garage, patio, and more — without ever leaving the room.</p>
-          </div>
-        </div>
-
-        <div class="story">
-          <div class="story-img">
-            <img src="images/camera-live.jpeg" alt="Single live camera with smart lock and light controls" loading="lazy">
-          </div>
-          <div class="story-copy">
-            <h3>Watch and act in the moment</h3>
-            <p>Open a single camera and the controls for that room appear right below it — unlock a door or flip on the porch light while you watch.</p>
-          </div>
-        </div>
-
-        <div class="story story-flip">
-          <div class="story-img">
-            <img src="images/controls.jpeg" alt="Room-by-room smart home device controls" loading="lazy">
-          </div>
-          <div class="story-copy">
-            <h3>Your home, room by room</h3>
-            <p>A clean controls screen groups every accessory by room, so the right switch is always exactly where you'd expect it.</p>
-          </div>
-        </div>
-
-        <div class="story">
-          <div class="story-img">
-            <img src="images/settings.jpeg" alt="Photo Frame settings screen" loading="lazy">
-          </div>
-          <div class="story-copy">
-            <h3>Set it up in seconds</h3>
-            <p>Choose your albums, set the interval, toggle the clock and motion effects, and pick which HomeKit devices appear. Then let it run.</p>
+          <div class="pills" role="group" aria-label="Show on the frame">
+          <button type="button" data-show="frame" aria-pressed="true"
+            data-head="The photo is the screen"
+            data-text="Your photos fill it, with the time, your next event, and where and when the photo was taken."
+            data-alt="The frame: a photo with the time, the next event and the weather along the bottom">Photos</button>
+          <button type="button" data-show="calendar" aria-pressed="false"
+            data-head="Tap the date"
+            data-text="Everyone’s day on one line each, with the rain drawn in. Switch to seven days or a month, or add an event."
+            data-alt="A calendar card over the photo, with one line for each person">Calendar</button>
+          <button type="button" data-show="weather" aria-pressed="false"
+            data-head="Tap the weather"
+            data-text="One sentence first, then the hours and the week. The forecast comes from Apple Weather."
+            data-alt="A weather card over the photo">Weather</button>
+          <button type="button" data-show="music" aria-pressed="false"
+            data-head="Tap the note"
+            data-text="Your Apple Music playlists open in the corner. Tap a cover and it plays, with the photo still showing."
+            data-alt="A music card in the top left corner of the photo">Music</button>
+          <button type="button" data-show="wifi" aria-pressed="false"
+            data-head="Tap the Wi-Fi icon"
+            data-text="Guests point a phone at the code and join. The password isn’t written on the screen."
+            data-alt="A card with a code to scan for the guest Wi-Fi">Guest Wi-Fi</button>
+          <button type="button" data-show="doorbell" aria-pressed="false"
+            data-head="When the doorbell rings"
+            data-text="The camera comes up over the photo. Turn on the light or hold to unlock, then it goes away."
+            data-alt="The doorbell camera over the photo, with buttons for the light and the lock">Front door</button>
+          <button type="button" data-show="home" aria-pressed="false"
+            data-head="Lights, locks and doors"
+            data-text="Touch the photo, then Home. What needs you is at the top, and each room is a tap away."
+            data-alt="The Home screen with lights, locks and cameras">Home</button>
+          <button type="button" data-show="birthday" aria-pressed="false"
+            data-head="On the big days"
+            data-text="Birthdays and holidays get the whole screen every few photos, with pictures from past years."
+            data-alt="A full-screen birthday card for Nora, who turns 7">Birthdays</button>
+          <button type="button" data-show="settings" aria-pressed="false"
+            data-head="Change it where you see it"
+            data-text="Tap the clock, the event or the photo itself. There’s no long list of settings to dig through."
+            data-alt="The frame with outlines around what can be changed">Settings</button>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Apple TV -->
-  <section id="appletv" class="section">
-    <div class="section-inner">
-      <p class="eyebrow center">New Platform</p>
-      <h2 class="section-title">Now on Apple TV.</h2>
-      <p class="section-sub">Take Vista Frame to the biggest screen in the room. Your photos, live weather, Apple Music, HomeKit controls, and guest Wi-Fi QR — all navigated with the Siri Remote.</p>
-
-      <div class="tv-grid">
-        <div class="tv-item">
-          <img src="images/appletv-slideshow-2.png" alt="Apple TV showing full-screen photo of red rock formations with time, date, location, and weather chip" loading="lazy">
-          <p>Full-screen slideshow with time, date, location &amp; live weather chip</p>
+    <section class="band white" id="new">
+      <div class="wrap rows">
+        <div class="stack">
+          <h2>New in version 2.0, coming soon</h2>
+          <p>The frame was redrawn around one idea. The photo stays, and everything else is one touch away.</p>
         </div>
-        <div class="tv-item">
-          <img src="images/appletv-weather.png" alt="Apple TV animated night-sky weather screen with 7-day forecast" loading="lazy">
-          <p>Animated weather screen — 7-day forecast, powered by Apple Weather</p>
+        <div class="row">
+          <div class="ipad"><div class="screen"><img src="images/leave.jpg" alt="A card over the photo says when to leave for the dentist" width="1600" height="1112" loading="lazy"></div></div>
+          <div class="stack">
+            <span class="tag">iPad</span>
+            <h3>It tells you when to leave</h3>
+            <p>The next event sits under the date. If it has an address, a card tells you when to head out, using the drive time from Apple Maps.</p>
+          </div>
         </div>
-        <div class="tv-item">
-          <img src="images/appletv-homekit-controls.png" alt="Apple TV HomeKit room-by-room controls dashboard" loading="lazy">
-          <p>Room-by-room HomeKit controls — lights, fans, locks, and more</p>
+        <div class="row flip">
+          <div class="ipad"><div class="screen"><img src="images/cards.jpg" alt="The screen is split between a birthday and a holiday" width="1600" height="1112" loading="lazy"></div></div>
+          <div class="stack">
+            <span class="tag">iPad</span>
+            <h3>Birthdays and holidays join in</h3>
+            <p>Two on the same day share the screen. Add your own festivals, and tap a card to count down to the next one.</p>
+          </div>
         </div>
-        <div class="tv-item">
-          <img src="images/appletv-slideshow-1.png" alt="Apple TV showing aerial city night photo" loading="lazy">
-          <p>Your memories displayed large — every photo with its story</p>
+        <div class="row">
+          <div class="ipad"><div class="screen"><img src="images/settings-photo.jpg" alt="A photo with a card for changing its size, frame and transition" width="1600" height="1112" loading="lazy"></div></div>
+          <div class="stack">
+            <span class="tag">iPad</span>
+            <h3>Settings you can see</h3>
+            <p>Tap the photo to change how photos look, and watch it change behind the card.</p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="cta-center">
-        <a class="btn-store" href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823" target="_blank" rel="noopener">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.19-1.73-1.36-.14-2.65.8-3.34.8-.68 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.18-1.54 2.67-.39 6.62 1.1 8.79.73 1.06 1.6 2.25 2.74 2.21 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.08 2.65-2.15.84-1.23 1.18-2.42 1.2-2.48-.03-.01-2.29-.88-2.31-3.49zM14.87 5.98c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.3-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.21z"/></svg>
-          <span class="store-text">
-            <span class="store-small">Download on the</span>
-            <span class="store-big">App Store</span>
-          </span>
-        </a>
+    <section class="band dark" id="tv">
+      <div class="wrap row flip">
+        <div class="tv"><img src="images/tv.jpg" alt="Vista Frame on Apple TV, with the photo and a row of buttons along the bottom" width="1600" height="900" loading="lazy"></div>
+        <div class="stack">
+          <h2>On the biggest screen too</h2>
+          <p>Apple TV shows your photos, weather, cameras, Home controls, music and guest Wi-Fi, all from the remote. The calendar, birthdays and holidays are on iPad only.</p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Privacy -->
-  <section class="section section-alt">
-    <div class="section-inner">
-      <p class="eyebrow center">Privacy</p>
-      <h2 class="section-title">What stays on your device.</h2>
-      <div class="privacy-grid">
-        <div class="privacy-card">
-          <strong>Photos &amp; videos</strong>
-          <span>Read for display only. Never uploaded or copied off your device.</span>
+    <section class="band white" id="privacy">
+      <div class="wrap">
+        <h2>What’s yours stays with you</h2>
+        <div class="facts">
+          <div><h3>Photos</h3><p>Shown on your screen, never uploaded by the app.</p></div>
+          <div><h3>Calendar</h3><p>Read on your iPad. An event’s address goes to Apple Maps only to work out when to leave.</p></div>
+          <div><h3>Home and cameras</h3><p>Run through Apple’s HomeKit. We never see them.</p></div>
+          <div><h3>You</h3><p>No account, no ads and no tracking.</p></div>
         </div>
-        <div class="privacy-card">
-          <strong>HomeKit data</strong>
-          <span>Handled directly by Apple's HomeKit framework. Never touches our servers.</span>
-        </div>
-        <div class="privacy-card">
-          <strong>Apple Music</strong>
-          <span>Playback uses Apple's MusicKit framework with your existing subscription. No credentials are stored by the app.</span>
-        </div>
-        <div class="privacy-card">
-          <strong>No tracking</strong>
-          <span>No analytics, no advertising SDKs, no crash reporters — at all.</span>
-        </div>
-        <div class="privacy-card">
-          <strong>No accounts</strong>
-          <span>Nothing to sign in to. No servers of our own. Nothing to breach.</span>
-        </div>
+        <p><a href="privacy.html">Read the privacy policy</a></p>
       </div>
-      <div class="cta-center">
-        <a class="btn-ghost" href="privacy.html">Read the full Privacy Policy →</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <img class="brand-mark" src="images/app-icon.png" alt="">
-        <span>Vista Frame</span>
+    <section class="band last">
+      <div class="wrap">
+        <div class="stack">
+          <h2>Put an old iPad back to work</h2>
+          <p>For iPad with iPadOS 15 or later, and Apple TV with tvOS 18 or later.</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823">Free on the App Store</a>
       </div>
-      <nav class="footer-nav">
-        <a href="#features">Features</a>
-        <a href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823" target="_blank" rel="noopener">App Store</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy policy</a>
         <a href="mailto:mac.kalvin@mac.com">Contact</a>
+        <a href="https://apps.apple.com/us/app/isecurephotoframe/id6784956823">App Store</a>
+        <a href="../index.html">More apps</a>
       </nav>
-      <p class="footer-legal">© 2026 Vista Frame. Not affiliated with Apple Inc. HomeKit, WeatherKit, MusicKit, and Apple TV are trademarks of Apple Inc.</p>
+      <p>© 2026 Vista Frame. Not affiliated with Apple Inc. Apple Music, Apple TV, Apple Weather, HomeKit and iPad are trademarks of Apple Inc. The names, events and photos shown are samples.</p>
     </div>
   </footer>
 
+  <script>
+    // Tapping a ring or a button puts that screen on the frame.
+    const stage = document.getElementById("stage");
+    const shot = document.getElementById("shot");
+    const back = document.getElementById("back");
+    const pills = [...stage.querySelectorAll(".pills button")];
+
+    function show(id) {
+      const pill = pills.find((p) => p.dataset.show === id);
+      pills.forEach((p) => p.setAttribute("aria-pressed", p === pill));
+      shot.src = "images/" + id + ".jpg";
+      shot.alt = pill.dataset.alt;
+      document.getElementById("head").textContent = pill.dataset.head;
+      document.getElementById("text").textContent = pill.dataset.text;
+      stage.classList.toggle("away", id !== "frame");
+      back.hidden = id === "frame";
+    }
+
+    stage.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-show]");
+      if (!button) return;
+      show(button.dataset.show);
+      // The ring or the Back button has just gone away, so keep the keyboard somewhere useful.
+      if (button.classList.contains("spot")) back.focus({ preventScroll: true });
+      if (button === back) pills[0].focus({ preventScroll: true });
+    });
+
+    // Fetch the other screens once the page is up, so each tap is instant.
+    addEventListener("load", () => pills.forEach((p) => { new Image().src = "images/" + p.dataset.show + ".jpg"; }));
+  </script>
 </body>
 </html>
