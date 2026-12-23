@@ -140,3 +140,8 @@ p { max-width: 58ch; text-wrap: pretty; }
   .stage .about { order: 2; min-height: 11em; }
   .top nav { order: 1; width: 100%; margin: 0; gap: 0 18px; }
 }
+
+/* Phones: the Apple TV part is further down the main page, so the links fit on one line. */
+@media (max-width: 480px) {
+  .top nav a[href$="#tv"] { display: none; }
+}
